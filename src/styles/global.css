@@ -1,0 +1,30 @@
+*{
+    border: 0;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+:root{
+    --color-primary: #D49A2A;
+    --color-background-primary: #FFFFFF;
+    --color-background-secondary: #FAFAFA;
+    --surface-card:#F2F4F7;
+    --surface-footer:#49280F;
+    --color-black:#1C222B;
+    --color-green:#2E6F40;
+    --color-light-brown: #6E472B;
+
+    --font-size-h1: 64px;    
+    --font-size-h2: 40px;    
+    --font-size-h3: 30px;    
+    --font-size-h4: 28px;    
+    --font-size-h5: 20px;
+    --font-size-body: 18px;
+
+    --font-title: "Montserrat", sans-serif;
+    --font-body: "Red Hat Mono", monospace;
+}
+
