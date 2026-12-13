@@ -1,0 +1,59 @@
+@import url(./global.css);
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-background-primary);
+    padding: 20px 48px;
+    border-bottom: 1px solid var(--surface-card);
+}
+
+.logo {
+    width: 45px;
+    height: auto;
+    display: block;
+}
+
+.nav-bar {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-bar a {
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    font-weight: 600;
+    color: var(--color-black);
+    transition: color 0.2s ease;
+}
+
+.nav-bar a:hover {
+    color: var(--color-primary);
+}
+
+.btn-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--color-green-light);
+    color: var(--color-background-primary);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    font-weight: 500;
+    padding: 14px 28px;
+    border-radius: 999px;
+    transition: opacity 0.2s ease;
+}
+
+.btn-whatsapp:hover {
+    opacity: 0.9;
+}
+
+.whats-icon {
+    width: 24px;
+    height: 24px;
+    display: block;
+    transform: scale(1.5);
+}
