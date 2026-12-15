@@ -27,6 +27,10 @@
     --font-size-h4: 28px;    
     --font-size-h5: 20px;
     --font-size-body: 18px;
+    --font-size-md: 16px;
+    --font-size-sm: 14px;
+    --font-size-btn: 13px;
+    --font-size-xs: 12px;
 
     --font-title: "Montserrat", sans-serif;
     --font-body: "Red Hat Mono", monospace;
